@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="repository.velmivio" name="Velmivio Repository" version="1.0.0" provider-name="Velmivio">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0" />
+  </requires>
+  <extension point="xbmc.addon.repository">
+    <dir>
+      <info>https://velmivio-hub.github.io/addons.xml</info>
+      <checksum>https://velmivio-hub.github.io/addons.xml.md5</checksum>
+      <datadir zip="true">https://velmivio-hub.github.io/</datadir>
+      <hashes>sha256</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Velmivio Repository</summary>
+    <description lang="en_GB">Official Velmivio build releases and source repository connectors. Selected publisher indexes download their own packages using Kodi.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

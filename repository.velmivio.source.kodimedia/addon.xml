@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="repository.velmivio.source.kodimedia" name="Velmivio Sources - Kodi Media" version="1.0.0" provider-name="Velmivio">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0" />
+  </requires>
+  <extension point="xbmc.addon.repository">
+    <dir>
+      <info>https://mr-evil1.github.io/kodi-media-repo/addons.xml</info>
+      <checksum>https://mr-evil1.github.io/kodi-media-repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://mr-evil1.github.io/kodi-media-repo/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Velmivio Sources - Kodi Media</summary>
+    <description lang="en_GB">Upstream catalogue connector for repository.kodi.media. Velmivio does not host or modify the publisher packages.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

@@ -1,0 +1,319 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="repository.velmivio" name="Velmivio Repository" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info>https://velmivio-hub.github.io/addons.xml</info>
+        <checksum>https://velmivio-hub.github.io/addons.xml.md5</checksum>
+        <datadir zip="true">https://velmivio-hub.github.io/</datadir>
+        <hashes>sha256</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Repository</summary>
+      <description lang="en_GB">Official Velmivio build releases and source repository connectors. Selected publisher indexes download their own packages using Kodi.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.bee" name="Velmivio Sources - Bee" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir minversion="19.0.0">
+        <info compressed="false">https://raw.githubusercontent.com/audiosistem/Bee-Queen/main/matrix/zips/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/audiosistem/Bee-Queen/main/matrix/zips/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/audiosistem/Bee-Queen/main/matrix/zips/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Bee</summary>
+      <description lang="en_GB">Upstream catalogue connector for Bee-Queen. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.worldomega" name="Velmivio Sources - World Omega" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/akeotaseo/World-Test_repo/main/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/akeotaseo/World-Test_repo/main/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/akeotaseo/World-Test_repo/main/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - World Omega</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.WorldOmega. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.twilight" name="Velmivio Sources - Twilight" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0.libs/master/repo_dir/addons.xml.gz</info>
+        <checksum>https://raw.githubusercontent.com/Twilight0/repository.twilight0.libs/master/repo_dir/addons.xml.gz.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0.libs/master/repo_dir/</datadir>
+        <hashes>false</hashes>
+      </dir>
+      <dir>
+        <info compressed="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0/master/repo_dir/addons.xml.gz</info>
+        <checksum>https://raw.githubusercontent.com/Twilight0/repository.twilight0/master/repo_dir/addons.xml.gz.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0/master/repo_dir/</datadir>
+        <hashes>false</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Twilight</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.twilight0. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.atlas" name="Velmivio Sources - Atlas" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/TechNEWSologyBuilder/atlas/main/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/TechNEWSologyBuilder/atlas/main/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/TechNEWSologyBuilder/atlas/main/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Atlas</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.atlas. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.bugatsinho" name="Velmivio Sources - Bugatsinho" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/bugatsinho/bugatsinho.github.io/master/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/bugatsinho/bugatsinho.github.io/master/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/bugatsinho/bugatsinho.github.io/master/_zips</datadir>
+        <hashes>false</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Bugatsinho</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.bugatsinho. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.dregs" name="Velmivio Sources - Dregs" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir minversion="21.0.0">
+        <info compressed="true">https://raw.github.com/dregs1/dregs1.github.io/master/omega/addons.xml</info>
+        <checksum>https://raw.github.com/dregs1/dregs1.github.io/master/omega/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.github.com/dregs1/dregs1.github.io/master/omega</datadir>
+        <hashes>false</hashes>
+      </dir>
+      <dir minversion="20.0.0" maxversion="20.9.9">
+        <info compressed="true">https://raw.github.com/dregs1/dregs1.github.io/master/nexus/addons.xml</info>
+        <checksum>https://raw.github.com/dregs1/dregs1.github.io/master/nexus/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.github.com/dregs1/dregs1.github.io/master/nexus</datadir>
+        <hashes>false</hashes>
+      </dir>
+      <dir minversion="19.0.0" maxversion="19.9.9">
+        <info compressed="true">https://raw.github.com/dregs1/dregs1.github.io/master/matrix/addons.xml</info>
+        <checksum>https://raw.github.com/dregs1/dregs1.github.io/master/matrix/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.github.com/dregs1/dregs1.github.io/master/matrix</datadir>
+        <hashes>false</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Dregs</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.dregs. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.ontv" name="Velmivio Sources - Ontv" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/nnllv0id/ontv-repo/main/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/nnllv0id/ontv-repo/main/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/nnllv0id/ontv-repo/main</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Ontv</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.ontv. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.kodimedia" name="Velmivio Sources - Kodi Media" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info>https://mr-evil1.github.io/kodi-media-repo/addons.xml</info>
+        <checksum>https://mr-evil1.github.io/kodi-media-repo/addons.xml.md5</checksum>
+        <datadir zip="true">https://mr-evil1.github.io/kodi-media-repo/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Kodi Media</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.kodi.media. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.michaz" name="Velmivio Sources - Michaz" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://michaz1988.github.io/repo/addons.xml</info>
+        <checksum>https://michaz1988.github.io/repo/addons.xml.md5</checksum>
+        <datadir zip="true">https://michaz1988.github.io/repo/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - Michaz</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.michaz. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.worldlivetv" name="Velmivio Sources - World Live Tv" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://WorldLiveTV.github.io/repo/addons.xml</info>
+        <checksum>https://WorldLiveTV.github.io/repo/addons.xml.md5</checksum>
+        <datadir zip="true">https://WorldLiveTV.github.io/repo/</datadir>
+        <hashes>true</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - World Live Tv</summary>
+      <description lang="en_GB">Upstream catalogue connector for repository.wltv. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.velmivio.source.resolveurl" name="Velmivio Sources - ResolveURL" version="1.0.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.addon" version="12.0.0" />
+    </requires>
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/Gujal00/smrzips/master/zips/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Velmivio Sources - ResolveURL</summary>
+      <description lang="en_GB">Upstream catalogue connector for Gujal00. Velmivio does not host or modify the publisher packages.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.2.0" provider-name="Velmivio">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+      <import addon="repository.velmivio" version="1.0.0" />
+      <import addon="repository.velmivio.source.bee" version="1.0.0" />
+      <import addon="repository.velmivio.source.worldomega" version="1.0.0" />
+      <import addon="repository.velmivio.source.twilight" version="1.0.0" />
+      <import addon="repository.velmivio.source.atlas" version="1.0.0" />
+      <import addon="repository.velmivio.source.bugatsinho" version="1.0.0" />
+      <import addon="repository.velmivio.source.dregs" version="1.0.0" />
+      <import addon="repository.velmivio.source.ontv" version="1.0.0" />
+      <import addon="repository.velmivio.source.kodimedia" version="1.0.0" />
+      <import addon="repository.velmivio.source.michaz" version="1.0.0" />
+      <import addon="repository.velmivio.source.worldlivetv" version="1.0.0" />
+      <import addon="repository.velmivio.source.resolveurl" version="1.0.0" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.python.pluginsource" library="directory.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="kodi.context.item">
+      <menu id="kodi.core.main">
+        <item library="save_favourite.py">
+          <label>Add to Velmivio favourites...</label>
+          <visible>!String.IsEqual(ListItem.Label,..) + !String.IsEmpty(ListItem.Label) + [!String.IsEmpty(ListItem.FolderPath) | !String.IsEmpty(ListItem.FileNameAndPath)] + !String.IsEqual(Container.PluginName,script.velnora.wizard)</visible>
+        </item>
+      </menu>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Install, repair or update the complete Velmivio build</summary>
+      <description lang="en_GB">Installs the 18 selected media add-ons and compatible skin using Kodi native repository downloads, retains favourites and configures the native Velmivio menu. Updates preserve working add-ons and apply changed menu files only.</description>
+      <platform>all</platform>
+      <assets>
+        <icon>icon.png</icon>
+        <fanart>resources/art/tv.jpg</fanart>
+      </assets>
+      <license>MIT</license>
+    </extension>
+  </addon>
+</addons>

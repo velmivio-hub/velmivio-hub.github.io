@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="repository.velmivio.source.twilight" name="Velmivio Sources - Twilight" version="1.0.0" provider-name="Velmivio">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0" />
+  </requires>
+  <extension point="xbmc.addon.repository">
+    <dir>
+      <info compressed="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0.libs/master/repo_dir/addons.xml.gz</info>
+      <checksum>https://raw.githubusercontent.com/Twilight0/repository.twilight0.libs/master/repo_dir/addons.xml.gz.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0.libs/master/repo_dir/</datadir>
+      <hashes>false</hashes>
+    </dir>
+    <dir>
+      <info compressed="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0/master/repo_dir/addons.xml.gz</info>
+      <checksum>https://raw.githubusercontent.com/Twilight0/repository.twilight0/master/repo_dir/addons.xml.gz.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/Twilight0/repository.twilight0/master/repo_dir/</datadir>
+      <hashes>false</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Velmivio Sources - Twilight</summary>
+    <description lang="en_GB">Upstream catalogue connector for repository.twilight0. Velmivio does not host or modify the publisher packages.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

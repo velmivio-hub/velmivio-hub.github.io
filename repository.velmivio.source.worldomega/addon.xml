@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="repository.velmivio.source.worldomega" name="Velmivio Sources - World Omega" version="1.0.0" provider-name="Velmivio">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0" />
+  </requires>
+  <extension point="xbmc.addon.repository">
+    <dir>
+      <info compressed="false">https://raw.githubusercontent.com/akeotaseo/World-Test_repo/main/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/akeotaseo/World-Test_repo/main/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/akeotaseo/World-Test_repo/main/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Velmivio Sources - World Omega</summary>
+    <description lang="en_GB">Upstream catalogue connector for repository.WorldOmega. Velmivio does not host or modify the publisher packages.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

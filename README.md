@@ -1,11 +1,10 @@
-# Velmivio
+# Velmivio 2.2.0
+Official Kodi file manager source: https://velmivio-hub.github.io/
 
-Official Kodi source: https://velmivio-hub.github.io/
+1. Install repository.velmivio-1.0.0.zip via Install from zip file.
+2. Install from repository → Velmivio Repository → Program add-ons → Velmivio Wizard.
+3. Open the Wizard → Install / update complete Velmivio.
 
-Current version: **2.1.1**
+Kodi installs the source repositories as dependencies of the wizard. The wizard asks Kodi to install or enable the 18 selected media add-ons and the skin, using upstream publishers' repository catalogues and Kodi's official repository for compatible dependencies. No platform-specific binaries, user data, third-party add-on archives, or media streams are uploaded by this build. Publishers can be unavailable or incompatible; the wizard reports missing or disabled components rather than claiming success. Retrying installs only missing components. Kodi's native repository update system handles future addon versions. The wizard applies only changed home/settings files, retaining existing media app settings and favourites. Native custom home applies to Aeon Nox: SiLVO 10.0.3; other skin versions receive native shortcuts.
 
-Add the source in Kodi File Manager, install `Velmivio-Wizard-2.1.1.zip` from ZIP, then open Velmivio Wizard in Program add-ons and select Install / update Velmivio.
-
-Velmivio uses the existing Aeon Nox: SiLVO skin. Its custom home is designed for skin version 10.0.3. Other compatible skin versions retain their existing home and receive the shortcut artwork. Existing media add-ons and libraries are not redistributed. The wizard keeps a backup of the preceding home, settings and file sources, and preserves favourites. No CMD or PowerShell is included.
-
-This source contains one Velnora/Velmivio-owned package. Fresh devices need the compatible skin and their own authorized media add-ons. Physical-device compatibility and media playback still require testing.
+The previous standalone 2.1.1 ZIP remains available at its original path for rollback. Device testing is required.
