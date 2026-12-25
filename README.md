@@ -1,10 +1,11 @@
-# Velmivio 2.4.0
+# Velmivio 2.4.1
 Official Kodi file manager source: https://velmivio-hub.github.io/
 
-1. Install repository.velmivio-1.0.2.zip from the source.
-2. Install from repository → Velmivio Repository → Program add-ons → Velmivio Wizard 2.4.0.
+1. Install repository.velmivio-1.0.3.zip from the source, or update your existing repository.
+2. Install from repository → Velmivio Repository → Program add-ons → Velmivio Wizard 2.4.1.
 3. Open the Wizard → Install / update complete Velmivio.
+4. Accept the completion notice. Kodi will shut down using its own Quit command. Reopen normally and keep the installed skin if Kodi asks.
 
-The full installer registers the original public file-manager sources and 12 repository connectors, then installs 52 portable packages from publisher repositories and requests the 2 device-specific playback components through Kodi. It uses Kodi's own HTTP stack first, with validated HTTPS and native Kodi catalogue fallbacks. All 66 required components must be enabled before the wizard calls the native menu installer; missing packages are reported and retried without overwriting existing add-ons. A missing provider selected from the menu can be installed with its dependencies and opened after verification. No Windows scripts, copied Kodi database, credentials or public hosting of third-party packages. Kodi may show its native installation confirmations.
+The installer registers the original public file-manager sources and 12 repository connectors, then installs 52 portable packages from publisher repositories and requests the 2 device-specific playback components through Kodi. All 66 required components must be enabled before the wizard applies the native menu. The largest package, the skin, is downloaded separately at the end with byte progress, time limits, checksum validation, free storage checks, reusable cache and HTTP Range resume when supported. Existing add-ons and settings are kept. Kodi's native package installer is a fallback. A one-time startup service finalizes the real skin activation on the next launch; there is no live ReloadSkin during installation, Windows CMD, force-kill or persistent background downloader. If the app is interrupted before completion, the next startup offers to resume.
 
-The earlier versions and backups remain available. Native shortcut and favourites configuration is retained. The source offers one repository ZIP; no separate menu or recovery ZIP is required for an online install. Upstream availability, Kodi versions and device-specific packages can vary. A clean-device runtime test is required.
+Missing providers can be installed from the menu on demand. No copied Kodi databases, credentials or public hosting of third-party packages. Kodi may show native installation and skin-change confirmations. Upstream availability, Kodi versions and device-specific packages can vary. Clean-device runtime testing is required. Previous releases remain available.
