@@ -1,12 +1,6 @@
-# Velmivio 2.2.0
-Official Kodi file manager source: https://velmivio-hub.github.io/
+# Velmivio 2.3.0
+Official source: https://velmivio-hub.github.io/
 
-1. Install repository.velmivio-1.0.1.zip via Install from zip file.
-2. Install from repository → Velmivio Repository → Program add-ons → Velmivio Wizard.
-3. Open the Wizard → Install / update complete Velmivio.
+Install repository.velmivio-1.0.1.zip from the source; then install Velmivio Wizard from Program add-ons in Velmivio Repository. Open Install / update complete Velmivio. The wizard downloads the exact portable build packages directly from original publisher locations recorded in the supplied working Kodi backup (OnTV uses the standard versioned package path from its source repository), validates the package IDs and versions, stages missing portable add-on directories, installs device-specific components through Kodi, and applies the native home configuration. Missing or updated packages use Kodi's native repository installer. Unavailable upstream packages are reported, not silently counted as success.
 
-Kodi installs the source repositories as dependencies of the wizard. The wizard asks Kodi to install or enable the 18 selected media add-ons and the skin, using upstream publishers' repository catalogues and Kodi's official repository for compatible dependencies. No platform-specific binaries, user data, third-party add-on archives, or media streams are uploaded by this build. Publishers can be unavailable or incompatible; the wizard reports missing or disabled components rather than claiming success. Retrying installs only missing components. Kodi's native repository update system handles future addon versions. The wizard applies only changed home/settings files, retaining existing media app settings and favourites. Native custom home applies to Aeon Nox: SiLVO 10.0.3; other skin versions receive native shortcuts.
-
-The previous standalone 2.1.1 ZIP remains available at its original path for rollback. Device testing is required.
-
-Repository 1.0.1 uses raw GitHub endpoints for Kodi index and package downloads. GitHub Pages remains the file manager source.
+The public repository contains only Velmivio's own code, artwork and repository descriptors, not third-party archives or personal data. A separately provided private recovery installer contains a verified snapshot of the 52 portable packages from the working build plus 12 repository packages. No copied Kodi databases, user credentials or Windows binaries. Existing add-ons, settings and favourites are retained; repeat installation requests only missing components. Runtime testing on a clean Kodi device is required.

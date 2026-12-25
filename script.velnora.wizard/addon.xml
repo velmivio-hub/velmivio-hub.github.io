@@ -1,19 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.2.0" provider-name="Velmivio">
+<addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.3.0" provider-name="Velmivio">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
-    <import addon="repository.velmivio" version="1.0.0" />
-    <import addon="repository.velmivio.source.bee" version="1.0.0" />
-    <import addon="repository.velmivio.source.worldomega" version="1.0.0" />
-    <import addon="repository.velmivio.source.twilight" version="1.0.0" />
-    <import addon="repository.velmivio.source.atlas" version="1.0.0" />
-    <import addon="repository.velmivio.source.bugatsinho" version="1.0.0" />
-    <import addon="repository.velmivio.source.dregs" version="1.0.0" />
-    <import addon="repository.velmivio.source.ontv" version="1.0.0" />
-    <import addon="repository.velmivio.source.kodimedia" version="1.0.0" />
-    <import addon="repository.velmivio.source.michaz" version="1.0.0" />
-    <import addon="repository.velmivio.source.worldlivetv" version="1.0.0" />
-    <import addon="repository.velmivio.source.resolveurl" version="1.0.0" />
   </requires>
   <extension point="xbmc.python.script" library="default.py">
     <provides>executable</provides>
@@ -30,8 +18,8 @@
     </menu>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <summary lang="en_GB">Install, repair or update the complete Velmivio build</summary>
-    <description lang="en_GB">Installs the 18 selected media add-ons and compatible skin using Kodi native repository downloads, retains favourites and configures the native Velmivio menu. Updates preserve working add-ons and apply changed menu files only.</description>
+    <summary lang="en_GB">Complete build recovery, repair and updates</summary>
+    <description lang="en_GB">Velmivio native menu, build recovery and Kodi repository updates. Installs only missing components and preserves user settings.</description>
     <platform>all</platform>
     <assets>
       <icon>icon.png</icon>
