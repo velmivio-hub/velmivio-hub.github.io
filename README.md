@@ -1,6 +1,10 @@
-# Velmivio 2.3.0
-Official source: https://velmivio-hub.github.io/
+# Velmivio 2.4.0
+Official Kodi file manager source: https://velmivio-hub.github.io/
 
-Install repository.velmivio-1.0.1.zip from the source; then install Velmivio Wizard from Program add-ons in Velmivio Repository. Open Install / update complete Velmivio. The wizard downloads the exact portable build packages directly from original publisher locations recorded in the supplied working Kodi backup (OnTV uses the standard versioned package path from its source repository), validates the package IDs and versions, stages missing portable add-on directories, installs device-specific components through Kodi, and applies the native home configuration. Missing or updated packages use Kodi's native repository installer. Unavailable upstream packages are reported, not silently counted as success.
+1. Install repository.velmivio-1.0.2.zip from the source.
+2. Install from repository → Velmivio Repository → Program add-ons → Velmivio Wizard 2.4.0.
+3. Open the Wizard → Install / update complete Velmivio.
 
-The public repository contains only Velmivio's own code, artwork and repository descriptors, not third-party archives or personal data. A separately provided private recovery installer contains a verified snapshot of the 52 portable packages from the working build plus 12 repository packages. No copied Kodi databases, user credentials or Windows binaries. Existing add-ons, settings and favourites are retained; repeat installation requests only missing components. Runtime testing on a clean Kodi device is required.
+The full installer registers the original public file-manager sources and 12 repository connectors, then installs 52 portable packages from publisher repositories and requests the 2 device-specific playback components through Kodi. It uses Kodi's own HTTP stack first, with validated HTTPS and native Kodi catalogue fallbacks. All 66 required components must be enabled before the wizard calls the native menu installer; missing packages are reported and retried without overwriting existing add-ons. A missing provider selected from the menu can be installed with its dependencies and opened after verification. No Windows scripts, copied Kodi database, credentials or public hosting of third-party packages. Kodi may show its native installation confirmations.
+
+The earlier versions and backups remain available. Native shortcut and favourites configuration is retained. The source offers one repository ZIP; no separate menu or recovery ZIP is required for an online install. Upstream availability, Kodi versions and device-specific packages can vary. A clean-device runtime test is required.
