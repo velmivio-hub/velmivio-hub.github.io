@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.velmivio.navigation" name="Velmivio Navigation" version="1.0.0" provider-name="Velmivio">
+  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+  <extension point="xbmc.python.pluginsource" library="navigation.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Velmivio media navigation</summary>
+    <description lang="en_GB">TV, favourites and safe navigation for Velmivio. The separate Velmivio Wizard installs and updates the build.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>

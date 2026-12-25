@@ -1,20 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.4.2" provider-name="Velmivio">
+<addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.4.3" provider-name="Velmivio">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
+    <import addon="plugin.video.velmivio.navigation" version="1.0.0" />
   </requires>
   <extension point="xbmc.python.script" library="default.py">
     <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.python.pluginsource" library="directory.py">
-    <provides>video</provides>
   </extension>
   <extension point="xbmc.service" library="service.py" />
   <extension point="kodi.context.item">
     <menu id="kodi.core.main">
       <item library="save_favourite.py">
         <label>Add to Velmivio favourites...</label>
-        <visible>!String.IsEqual(ListItem.Label,..) + !String.IsEmpty(ListItem.Label) + [!String.IsEmpty(ListItem.FolderPath) | !String.IsEmpty(ListItem.FileNameAndPath)] + !String.IsEqual(Container.PluginName,script.velnora.wizard)</visible>
+        <visible>!String.IsEqual(ListItem.Label,..) + !String.IsEmpty(ListItem.Label) + [!String.IsEmpty(ListItem.FolderPath) | !String.IsEmpty(ListItem.FileNameAndPath)] + !String.IsEqual(Container.PluginName,script.velnora.wizard) + !String.IsEqual(Container.PluginName,plugin.video.velmivio.navigation)</visible>
       </item>
     </menu>
   </extension>
