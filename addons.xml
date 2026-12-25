@@ -275,7 +275,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.4.1" provider-name="Velmivio">
+  <addon id="script.velnora.wizard" name="Velmivio Wizard" version="2.4.2" provider-name="Velmivio">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
