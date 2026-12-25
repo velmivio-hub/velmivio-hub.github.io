@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="repository.velmivio" name="Velmivio Repository" version="1.0.0" provider-name="Velmivio">
+<addon id="repository.velmivio" name="Velmivio Repository" version="1.0.1" provider-name="Velmivio">
   <requires>
     <import addon="xbmc.addon" version="12.0.0" />
   </requires>
   <extension point="xbmc.addon.repository">
     <dir>
-      <info>https://velmivio-hub.github.io/addons.xml</info>
-      <checksum>https://velmivio-hub.github.io/addons.xml.md5</checksum>
-      <datadir zip="true">https://velmivio-hub.github.io/</datadir>
+      <info compressed="false">https://raw.githubusercontent.com/velmivio-hub/velmivio-hub.github.io/main/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/velmivio-hub/velmivio-hub.github.io/main/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/velmivio-hub/velmivio-hub.github.io/main/</datadir>
       <hashes>sha256</hashes>
     </dir>
   </extension>
@@ -21,3 +21,4 @@
     </assets>
   </extension>
 </addon>
+  
