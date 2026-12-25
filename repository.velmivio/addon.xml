@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="repository.velmivio" name="Velmivio Repository" version="1.0.7" provider-name="Velmivio">
+<addon id="repository.velmivio" name="Velmivio Repository" version="1.0.8" provider-name="Velmivio">
   <requires>
     <import addon="xbmc.addon" version="12.0.0" />
   </requires>
